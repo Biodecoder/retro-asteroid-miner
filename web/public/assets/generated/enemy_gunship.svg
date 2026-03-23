@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="gunshipBody" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#617362"/>
+      <stop offset="1" stop-color="#29352c"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#131914" stroke-width="2">
+    <polygon points="48,10 66,26 30,26" fill="#9e8a5e"/>
+    <rect x="30" y="24" width="36" height="40" rx="4" fill="url(#gunshipBody)"/>
+    <rect x="20" y="34" width="12" height="26" rx="3" fill="#435445"/>
+    <rect x="64" y="34" width="12" height="26" rx="3" fill="#435445"/>
+    <rect x="16" y="42" width="4" height="20" rx="2" fill="#1f281f"/>
+    <rect x="76" y="42" width="4" height="20" rx="2" fill="#1f281f"/>
+    <rect x="40" y="30" width="16" height="12" rx="3" fill="#ff835b"/>
+    <rect x="36" y="50" width="8" height="14" rx="2" fill="#31412f"/>
+    <rect x="52" y="50" width="8" height="14" rx="2" fill="#31412f"/>
+    <polygon points="24,62 30,62 27,88" fill="#ff8d58" stroke="none"/>
+    <polygon points="42,64 48,64 45,90" fill="#ff8d58" stroke="none"/>
+    <polygon points="60,64 66,64 63,90" fill="#ff8d58" stroke="none"/>
+  </g>
+</svg>

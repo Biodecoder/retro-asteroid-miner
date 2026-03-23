@@ -1,0 +1,34 @@
+name: RetroAsteroidMiner
+options:
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+targets:
+  RetroAsteroidMiner:
+    type: application
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: "com.example.retroasteroidminer"
+        GENERATE_INFOPLIST_FILE: "YES"
+        INFOPLIST_KEY_LSApplicationCategoryType: "public.app-category.games"
+        MARKETING_VERSION: "1.1"
+        CURRENT_PROJECT_VERSION: "1"
+        CODE_SIGN_STYLE: "Automatic"
+
+  RetroAsteroidMinerTests:
+    type: bundle.unit-test
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: Tests/RetroAsteroidMinerTests
+    dependencies:
+      - target: RetroAsteroidMiner
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: "com.example.retroasteroidminer.tests"
+        GENERATE_INFOPLIST_FILE: "YES"

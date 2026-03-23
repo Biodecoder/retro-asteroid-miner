@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="raiderBody" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#6c606f"/>
+      <stop offset="1" stop-color="#2a2330"/>
+    </linearGradient>
+    <linearGradient id="raiderNose" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#d37562"/>
+      <stop offset="1" stop-color="#6b1f28"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#14131a" stroke-width="2">
+    <polygon points="48,10 62,28 34,28" fill="url(#raiderNose)"/>
+    <rect x="36" y="26" width="24" height="34" rx="4" fill="url(#raiderBody)"/>
+    <polygon points="24,34 36,40 36,62 24,56" fill="#3f3348"/>
+    <polygon points="72,34 60,40 60,62 72,56" fill="#3f3348"/>
+    <rect x="28" y="60" width="12" height="18" rx="2" fill="#342b3f"/>
+    <rect x="56" y="60" width="12" height="18" rx="2" fill="#342b3f"/>
+    <rect x="40" y="34" width="6" height="10" rx="2" fill="#ba77ff"/>
+    <rect x="50" y="34" width="6" height="10" rx="2" fill="#ba77ff"/>
+    <rect x="32" y="64" width="4" height="10" rx="2" fill="#ba77ff"/>
+    <rect x="60" y="64" width="4" height="10" rx="2" fill="#ba77ff"/>
+    <polygon points="34,78 40,78 37,92" fill="#ff8d5d" stroke="none"/>
+    <polygon points="56,78 62,78 59,92" fill="#ff8d5d" stroke="none"/>
+  </g>
+</svg>

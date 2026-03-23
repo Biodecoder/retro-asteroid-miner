@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Retro Asteroid Miner</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="game-panel">
+        <div class="frame-glow"></div>
+        <canvas id="game" width="1280" height="720" aria-label="Retro Asteroid Miner game canvas"></canvas>
+        <button id="start-btn" class="sr-only" type="button">Start game</button>
+      </section>
+      <aside class="info-rail" aria-label="Keyboard controls">
+        <h1>Keyboard Controls</h1>
+        <p>
+          Mine salvage, refit your ship between waves, and keep the drill nose pointed at trouble.
+        </p>
+        <ul>
+          <li><span>Move</span><strong>W / Arrow Up</strong></li>
+          <li><span>Turn</span><strong>A D / Arrows</strong></li>
+          <li><span>Fire</span><strong>Space</strong></li>
+          <li><span>Mine Pulse</span><strong>Shift</strong></li>
+          <li><span>Shop Nav</span><strong>Up / Down</strong></li>
+          <li><span>Buy</span><strong>Enter / B / 1-0</strong></li>
+          <li><span>Launch</span><strong>L / Space</strong></li>
+          <li><span>Fullscreen</span><strong>F</strong></li>
+        </ul>
+      </aside>
+    </main>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
